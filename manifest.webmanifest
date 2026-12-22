@@ -1,6 +1,6 @@
 {
-  "name": "Mercati ETF",
-  "short_name": "Mercati",
+  "name": "Overview Mercati",
+  "short_name": "Overview",
   "description": "Andamento e drawdown di ETF e titoli, aggiornato ogni giorno",
   "lang": "it",
   "id": "./",
